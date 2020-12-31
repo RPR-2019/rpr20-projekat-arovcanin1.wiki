@@ -11,3 +11,11 @@ Ukoliko se ne slažete sa prethodno navedenim stavkama, zamolila bih Vas da odgo
 5. Da li je potrebno napraviti statistiku o kvaliteti rada uposlenika? 
 6. Kako želite da izgleda korisnički interface? 
 
+Odgovori:
+
+1. Unos je potrebno ograničiti u smislu validacije podataka, a ne količine podataka koji se mogu unijeti u aplikaciju.
+2. Nisam siguran da razumijem pitanje. (tehničko pitanje)
+3. Da, potrebno je omogućiti promjenu i brisanje podataka.
+4. Da, potrebno je omogućiti pretragu uposlenika i pacijenata po imenima i prezimenima ili po jedinstvenom broju.
+5. Da, potrebno je napraviti mogućnost ispisivanja takve statistike u obliku izvještaja.
+
